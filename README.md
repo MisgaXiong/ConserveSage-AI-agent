@@ -1,7 +1,5 @@
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/AI-Powered-blue?style=flat-square" alt="AI-Powered"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Cross-Subtype-Coverage-purple?style=flat-square" alt="Cross-Subtype Coverage"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Strain-Level-Resolution-green?style=flat-square" alt="Strain-Level Resolution"></a>
   <a href="#"><img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square" alt="Windows"></a>
   <a href="#"><img src="https://img.shields.io/badge/License-ToBeDetermined-lightgrey?style=flat-square" alt="License"></a>
 </p>
