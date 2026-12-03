@@ -1,5 +1,3 @@
-以下是严格基于您调整后的 HTML 内容，为您转换的 **GitHub README.md** 格式。您可以直接复制以下代码并粘贴到您的 `README.md` 文件中，它在 GitHub 上会呈现出专业、整洁且完全符合您修改细节的排版效果。
-
 ```markdown
 # 🧬 ConserveSage
 
