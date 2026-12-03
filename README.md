@@ -69,7 +69,7 @@ ConserveSage uses natural language interaction, allowing users to complete the e
 ### Scenario 1: Complete Primer Design Workflow
 ```
 # User initiates request
-User: Help me design a broad-spectrum qPCR primer-probe set for detecting all dengue virus serotypes
+User: Help me design a broad-spectrum qPCR primer-probe set for detecting all X virus serotypes
 
 # Agent executes automatically
 Agent: I'll design a broad-spectrum qPCR detection scheme for X virus.
