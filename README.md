@@ -69,13 +69,13 @@ ConserveSage uses natural language interaction, allowing users to complete the e
 ### Scenario 1: Complete Primer Design Workflow
 ```
 # User initiates request
-User: Help me design a broad-spectrum qPCR primer-probe set for detecting all X virus serotypes
+User: Help me design a broad-spectrum qPCR primer-probe set for detecting all dengue virus serotypes
 
 # Agent executes automatically
-Agent: I'll design a broad-spectrum qPCR detection scheme for X virus serotypes 1-4.
-      First, I need to download all X virus genomic data...
+Agent: I'll design a broad-spectrum qPCR detection scheme for X virus.
+      First, I need to download all x virus genomic data...
 
-[Auto-executing: Data Download → QC Filtering → Conservation Analysis → Primer Design → Validation]
+[Conversational based executing: Data Download → QC Filtering → Conservation Analysis → Primer Design → Validation]
 
 Analysis complete! I've designed 3 candidate primer-probe schemes:
 
