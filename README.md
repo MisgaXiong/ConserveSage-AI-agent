@@ -43,7 +43,7 @@
 
 ## 🔄 Workflow
 1. **📥 Genome Data Download**
-   Automatically downloads all genomic sequences of the target pathogen from public databases (e.g., NCBI, GISAID) to build a complete genomic dataset.
+   Automatically downloads all genomic sequences of the target pathogen from public databases (e.g., NCBI) to build a complete genomic dataset.
 
 2. **🧹 Data QC & Filtering**
    Performs quality filtering on downloaded sequences, removing low-quality, incomplete, or redundant sequences. Uses length filtering, similarity extraction, and other strategies to select a representative genome set.
