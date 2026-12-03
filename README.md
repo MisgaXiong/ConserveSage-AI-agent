@@ -209,7 +209,7 @@ git clone https://github.com/your-username/ConserveSage.git
 cd ConserveSage
 
 # 2. Configure environment variables
-# Ensure BLAST+ and MAFFT are installed and added to PATH
+# Ensure BLAST+ and MAFFT and NCBI datasets are installed and added to PATH
 
 # 3. Start the Agent
 
