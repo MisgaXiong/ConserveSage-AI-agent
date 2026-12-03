@@ -1,0 +1,47 @@
+{
+  "actions": [
+    {
+      "label": "validate_primer_ids",
+      "name": "Validate primer IDs in FASTA file",
+      "arguments": {
+        "file_path": "${args.genomes_path}",
+        "primers_path": "${args.primers_path}"
+      },
+      "stop_on_error": false
+    },
+    {
+      "label": "check_blast_path",
+      "name": "Check BLAST+ executable path",
+      "arguments": {
+        "blastn_path": "${args.blastn_path}"
+      },
+      "stop_on_error": false
+    },
+    {
+      "label": "run_primeralign",
+      "name": "Execute PrimerAlign.exe",
+      "arguments": {
+        "primeralign_exe": "H:\\AI-software\\Specific-AI-Skill-pipeline\\PrimerAlign\\PrimerAlign.exe",
+        "genomes_path": "${args.genomes_path}",
+        "primers_path": "${args.primers_path}",
+        "blastn_path": "${args.blastn_path}",
+        "makeblastdb_path": "${args.makeblastdb_path}",
+        "amplicon_path": "${args.amplicon_path}",
+        "match_score": "${args.match_score}",
+        "mismatch_score": "${args.mismatch_score}",
+        "gap_score": "${args.gap_score}",
+        "output_prefix": "${args.output_prefix}",
+        "threads": "${args.threads}"
+      },
+      "stop_on_error": false
+    },
+    {
+      "label": "parse_results",
+      "name": "Parse and report results from TSV files",
+      "arguments": {
+        "output_prefix": "${args.output_prefix}"
+      },
+      "stop_on_error": false
+    }
+  ]
+}

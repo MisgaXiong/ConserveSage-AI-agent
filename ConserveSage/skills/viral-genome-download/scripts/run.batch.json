@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "tool_name": "execute_shell_command",
+      "arguments": {
+        "command": "cd /d \"${args.download_dir}\" && \"H:\\AI-software\\Specific-AI-Skill-pipeline\\ViralGenomeDownload\\datasets.exe\" download virus genome taxon ${args.taxonomy_id} --include genome",
+        "timeout": 300
+      }
+    },
+    {
+      "tool_name": "execute_shell_command",
+      "arguments": {
+        "command": "cd /d \"${args.download_dir}\" && powershell -Command \"Expand-Archive -Path 'ncbi_dataset.zip' -DestinationPath '.' -Force; Rename-Item -Path 'ncbi_dataset' -NewName '${args.taxonomy_id}_ncbi_dataset'\"",
+        "timeout": 60
+      }
+    },
+    {
+      "tool_name": "execute_shell_command",
+      "arguments": {
+        "command": "cd /d \"${args.download_dir}\" && \"H:\\AI-software\\Specific-AI-Skill-pipeline\\ViralGenomeDownload\\datasets.exe\" summary virus genome taxon ${args.taxonomy_id} --as-json-lines | \"H:\\AI-software\\Specific-AI-Skill-pipeline\\ViralGenomeDownload\\dataformat.exe\" tsv virus-genome --fields accession,virus-name,host-name,host-common-name,geo-location,geo-region,geo-state,completeness,gene-count,length,release-date,bioprojects,biosample-acc,host-infraspecific-isolate,host-infraspecific-strain,isolate-collection-date | Out-File -FilePath \"${args.download_dir}\\${args.taxonomy_id}_summary.tsv\" -Encoding utf8",
+        "timeout": 120
+      }
+    }
+  ]
+}
